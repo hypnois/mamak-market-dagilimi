@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "supermarket_poligon",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"full_id":"w428167792","osm_id":"428167792","osm_type":"way","shop":"supermarket","name":"Yonca Alışveriş Merkezi","building":"yes","addr:city":"Mamak/Ankara"},"geometry":{"type":"MultiPolygon","coordinates":[[[[32.9583742,39.9114653],[32.9586531,39.9114612],[32.9587604,39.9118583],[32.9587255,39.9118624],[32.9587309,39.9119447],[32.958688,39.9119447],[32.9586558,39.9119282],[32.9586209,39.9119468],[32.9585753,39.9119365],[32.9585297,39.91192],[32.9584895,39.9118542],[32.9583742,39.9114653]]]]}}
+]
+}
