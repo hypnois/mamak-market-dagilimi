@@ -1,5 +1,5 @@
 """Mamak market dağılımı: 250 m ızgara, market sayısı + en yakın market uzaklığı, K-means.
-Çalıştırma:  python analiz.py   (veri: data/, çıktılar: cikti/)
+Çalıştırma:  python analiz.py   (girdi ve çıktılar aynı klasörde)
 Veri © OpenStreetMap contributors, ODbL 1.0. Çekim tarihi: 11.12.2026."""
 import json, math, numpy as np, pandas as pd
 import matplotlib.pyplot as plt
@@ -9,8 +9,8 @@ from sklearn.cluster import KMeans
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import silhouette_score, adjusted_rand_score
 
-DATA = 'data/'
-OUT  = 'cikti/'
+DATA = ''
+OUT  = ''
 SEED = 42
 CELL = 250          # m, ana analiz ızgarası
 MIN_FRAC = 0.25     # hücrenin en az %25'i mahalle içinde kalmalı
