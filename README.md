@@ -1,7 +1,7 @@
 # Süpermarketlerin mahalle içi mekânsal dağılımı: Ankara, Mamak
 
 AI-Enhanced Geographic Information Systems dersi, bireysel dönem projesi (Ankara Bilim Üniversitesi).
-Hazırlayan: Bengü Ertaş, 230303014.
+Hazırlayan: Bengü Ertaş.
 
 Üç komşu mahallede (Balkiraz, Demirlibahçe, Şafaktepe) OpenStreetMap'te kayıtlı market noktaları 250 m × 250 m hücrelere bölünür.
 Her hücre için **market sayısı** ve **en yakın markete Öklid uzaklığı** hesaplanır, iki özellik standartlaştırılır ve **K-means** (k = 4) ile kümelenir.
@@ -33,7 +33,6 @@ Koordinat dönüşümü (EPSG:4326 → EPSG:32636) `pyproj` kullanılmadan, enin
 
 - Veri: © OpenStreetMap contributors, [ODbL 1.0](https://www.openstreetmap.org/copyright). Çekim: QGIS 3.44 + QuickOSM, 11.12.2026.
 - OSM gönüllü katkıya dayanır, market tamlığı ölçülmemiştir. Ayrıntılar raporun sınırlılıklar bölümündedir.
-- Kod için lisans, depo sahibi tarafından seçilmelidir (bu dosyada belirtilmemiştir).
 
 ## Üretken yapay zekâ beyanı
 
